@@ -575,7 +575,7 @@ static void lcd_init(void) {
     lcd_cmd(0x01); sleep_ms(10);
     lcd_cmd(0x11); sleep_ms(120);
     lcd_cmd(0x3A); lcd_data(0x55);
-    lcd_cmd(0x36); lcd_data(0x28);
+    lcd_cmd(0x36); lcd_data(0xE8);
     lcd_cmd(0x29); sleep_ms(20);
 }
 

@@ -4207,7 +4207,7 @@ Disassembly of section .text:
 10002314:	4898      	ldr	r0, [pc, #608]	@ (10002578 <main+0x410>)
 10002316:	61ae      	str	r6, [r5, #24]
 10002318:	f009 f9aa 	bl	1000b670 <__spi_write_blocking_veneer>
-1000231c:	2328      	movs	r3, #40	@ 0x28
+1000231c:	23e8      	movs	r3, #232	@ 0xe8
 1000231e:	616e      	str	r6, [r5, #20]
 10002320:	0021      	movs	r1, r4
 10002322:	7023      	strb	r3, [r4, #0]
